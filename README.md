@@ -35,22 +35,13 @@
 
 ### 👨‍💻 Sobre mim
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Caio Jacques Monteiro"
-        self.role = "Tech Lead & Full-Stack Developer"
-        self.current_role = "Tech Lead @ NTT DATA"
-        self.location = "Extrema-MG, Brasil"
-        self.core_stack = ["Python", "Django", "React", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "Docker", "AWS", "Kafka"]
-        self.focus = ["Software Architecture", "DevOps & CI/CD", "Performance Optimization"]
-        
-    def get_status(self):
-        return "🚀 Transformando ideias complexas em código limpo e sistemas escaláveis."
+Olá! Eu sou o **Caio Jacques Monteiro**, **Tech Lead & Full-Stack Developer**, atualmente **Tech Lead @ NTT DATA**, em **Extrema-MG, Brasil**.
 
-me = Developer()
-print(me.get_status())
-```
+🚀 Aberto a novas oportunidades como Senior Full-Stack Developer / Tech Lead — remoto ou com relocação.
+
+**Stack principal:** Python · Django · React · TypeScript · Node.js · NestJS · PostgreSQL · Docker · AWS · Kafka
+
+> 🚀 Transformando ideias complexas em código limpo e sistemas escaláveis.
 
 * 🚀 **Atuação Profissional:** Liderança técnica de equipes, arquitetura de software e desenvolvimento end-to-end.
 * 🛠️ **Foco Atual:** Boas práticas de arquitetura, microsserviços, automações CI/CD e ecossistemas cloud.
