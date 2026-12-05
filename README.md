@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Banner / Animação em GIF ou SVG -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200§ion=header&text=Caio%20Monteiro 👋&fontSize=50&fontColor=79c0ff&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200&text=Caio%20Monteiro 👋&fontSize=50&fontColor=79c0ff&animation=twinkling" width="100%" />
 
   <h3>⚙️ Tech Lead & Full-Stack Software Engineer</h3>
 
@@ -122,4 +122,4 @@ $ curl -s https://api.github.com/users/EngCaioMonteiro | jq '.bio'
 </div>
 
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=100§ion=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=100&amp;section=footer" width="100%" />
