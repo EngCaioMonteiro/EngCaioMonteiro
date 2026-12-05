@@ -93,8 +93,8 @@ Olá! Eu sou o **Caio Jacques Monteiro**, **Tech Lead & Full-Stack Developer**, 
 <div align="center">
 
   <a href="https://github.com/EngCaioMonteiro">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=EngCaioMonteiro&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngCaioMonteiro&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api?username=EngCaioMonteiro&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=EngCaioMonteiro&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
   </a>
 
 </div>
